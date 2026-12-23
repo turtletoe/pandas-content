@@ -1,0 +1,35 @@
+{
+  "type": "graphic",
+  "id": "Phil/h:aa3acb6b87ad39d6",
+  "name": "h:aa3acb6b87ad39d6",
+  "author": "Phil",
+  "schema": 1,
+  "engine_min": "0.2.0",
+  "hash": "b0dbcc7d3bb857f5",
+  "spec": {
+    "version": 2,
+    "id": "h:aa3acb6b87ad39d6",
+    "kind": "weapon",
+    "name": "Pug Launcher",
+    "tags": [],
+    "size": 22,
+    "forward_deg": 0,
+    "when_left": "mirror",
+    "pivot": [
+      0.3808745050783267,
+      0.5871410979324649
+    ],
+    "anchors": [
+      {
+        "name": "muzzle",
+        "pos": [
+          0.7412348654386872,
+          0.3693693693693693
+        ]
+      }
+    ],
+    "file": "f1813b00dbab80d5417cd4b289376fe9f017cc28fe19b52574ae57ec5091ac76.webp"
+  },
+  "deps": [],
+  "rev": 1
+}
