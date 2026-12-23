@@ -1,0 +1,27 @@
+{
+  "type": "graphic",
+  "id": "turtletoe/h:2d29556e1cfaea6d",
+  "name": "h:2d29556e1cfaea6d",
+  "author": "turtletoe",
+  "schema": 1,
+  "engine_min": "0.2.0",
+  "hash": "c7ae308d68a136c8",
+  "spec": {
+    "version": 2,
+    "id": "h:2d29556e1cfaea6d",
+    "kind": "projectile",
+    "name": "Cow",
+    "tags": [],
+    "size": 22.18499127399651,
+    "forward_deg": 0,
+    "when_left": "mirror",
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "anchors": [],
+    "file": "9ac762b33520419da692b4fa7818dc59bc16f620c9f021ff475cfeb234a4c167.webp"
+  },
+  "deps": [],
+  "rev": 1
+}
