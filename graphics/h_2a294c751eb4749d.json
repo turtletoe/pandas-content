@@ -1,0 +1,27 @@
+{
+  "type": "graphic",
+  "id": "turtletoe/h:2a294c751eb4749d",
+  "name": "h:2a294c751eb4749d",
+  "author": "turtletoe",
+  "schema": 1,
+  "engine_min": "0.2.0",
+  "hash": "ef10157f24ba79c2",
+  "spec": {
+    "version": 2,
+    "id": "h:2a294c751eb4749d",
+    "kind": "weapon",
+    "name": "a cute cow in a slingshot",
+    "tags": [],
+    "size": 22,
+    "forward_deg": 0,
+    "when_left": "mirror",
+    "pivot": [
+      0.3333333333333333,
+      0.7
+    ],
+    "anchors": [],
+    "file": "bd6ba93e7186a7b2e5791ce7ca593cdff584c6d9d530de377b5b0fc0f66b7068.webp"
+  },
+  "deps": [],
+  "rev": 1
+}
