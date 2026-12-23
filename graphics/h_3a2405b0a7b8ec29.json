@@ -1,0 +1,27 @@
+{
+  "type": "graphic",
+  "id": "Phil/h:3a2405b0a7b8ec29",
+  "name": "h:3a2405b0a7b8ec29",
+  "author": "Phil",
+  "schema": 1,
+  "engine_min": "0.2.0",
+  "hash": "767591259a94c8fc",
+  "spec": {
+    "version": 2,
+    "id": "h:3a2405b0a7b8ec29",
+    "kind": "projectile",
+    "name": "Chocolate Ice Cream",
+    "tags": [],
+    "size": 20,
+    "forward_deg": 90,
+    "when_left": "mirror",
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "anchors": [],
+    "file": "2ee4365fa3f1ac1a33ead2138ff301cfbeedbbac586e13a19426942ffa8adf23.webp"
+  },
+  "deps": [],
+  "rev": 1
+}
