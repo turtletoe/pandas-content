@@ -1,0 +1,33 @@
+{
+  "type": "graphic",
+  "id": "Phil/set:8ccead84ff2c",
+  "name": "set:8ccead84ff2c",
+  "author": "Phil",
+  "schema": 1,
+  "engine_min": "0.2.0",
+  "hash": "37a09d84af750401",
+  "spec": {
+    "version": 2,
+    "id": "set:8ccead84ff2c",
+    "kind": "projectile",
+    "name": "Napolitana",
+    "tags": [
+      "ice cream"
+    ],
+    "size": 0,
+    "forward_deg": 0,
+    "when_left": "mirror",
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "anchors": [],
+    "members": [
+      "h:9bd0129aa24f0d71",
+      "h:45a1ee0c63e4ba99",
+      "h:3a2405b0a7b8ec29"
+    ]
+  },
+  "deps": [],
+  "rev": 1
+}
