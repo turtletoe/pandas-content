@@ -1,32 +1,23 @@
 {
   "type": "weapon",
-  "id": "you/-P- Homing Fireworks Show",
+  "id": "Phil/-P- Homing Fireworks Show",
   "name": "-P- Homing Fireworks Show",
-  "author": "you",
+  "author": "Phil",
   "schema": 1,
   "engine_min": "0.2.0",
-  "hash": "fc778782cd2a5969",
+  "hash": "877caeed62a1af26",
   "spec": {
-    "version": 2,
+    "version": 3,
     "name": "-P- Homing Fireworks Show",
     "spawn_point": "placed_point",
-    "rain_drops": 14,
-    "rain_wave_time": 1.2,
-    "rain_gap": 0.6,
-    "rain_target": "whole_map",
-    "rain_width": 200,
-    "rain_angle": 0,
-    "rain_random": false,
-    "rain_speed": 0,
-    "rain_delivery": "none",
     "held": "00632",
-    "cost": 8,
+    "cost": 4,
     "particles": [
       {
         "name": "Rocket",
         "primary": false,
-        "graphic": "00607",
-        "art_scale": 0.5,
+        "graphic": "h:41581563b5f28db5",
+        "art_scale": 0.8,
         "count": 1,
         "spread": 0,
         "gravity": 0,
@@ -36,7 +27,6 @@
         "fly_speed": 5,
         "steer": 3,
         "walk_speed": 1,
-        "jump_power": 1,
         "start_direction": "Away",
         "range_px": 1200,
         "emits": "",
@@ -70,6 +60,14 @@
               {
                 "fx": "emit_fx",
                 "target": "Trail"
+              },
+              {
+                "fx": "emit_fx",
+                "target": "Smoke Puff"
+              },
+              {
+                "fx": "emit_fx",
+                "target": "Flash"
               }
             ]
           },
@@ -87,7 +85,7 @@
                 "fx": "damage_player",
                 "damage": 5,
                 "radius": 60,
-                "force": 3,
+                "force": 1,
                 "affects": "everyone",
                 "max_per_target": 0
               },
@@ -110,7 +108,6 @@
               "lo": 2.5,
               "hi": null
             },
-            "include_in_presets": false,
             "modules": [
               {
                 "module": "emission",
@@ -236,7 +233,6 @@
               "lo": 2.5,
               "hi": null
             },
-            "include_in_presets": false,
             "modules": [
               {
                 "module": "emission",
@@ -335,7 +331,6 @@
               "lo": 2.5,
               "hi": null
             },
-            "include_in_presets": false,
             "modules": [
               {
                 "module": "emission",
@@ -424,7 +419,6 @@
               "lo": 33.6,
               "hi": null
             },
-            "include_in_presets": false,
             "modules": [
               {
                 "module": "emission",
@@ -513,7 +507,6 @@
               "lo": 8.96,
               "hi": 14.56
             },
-            "include_in_presets": false,
             "modules": [
               {
                 "module": "emission",
@@ -645,7 +638,6 @@
               "lo": 2,
               "hi": 3.2
             },
-            "include_in_presets": false,
             "modules": [
               {
                 "module": "emission",
@@ -684,15 +676,6 @@
                 "restitution": 0.4
               },
               {
-                "module": "tint",
-                "color": [
-                  96,
-                  66,
-                  44
-                ],
-                "variance": 0.15
-              },
-              {
                 "module": "alpha_over_life",
                 "curve": {
                   "points": [
@@ -716,6 +699,22 @@
                 "halo_shift": 0.1,
                 "core_alpha": 1,
                 "halo_alpha": 0
+              },
+              {
+                "module": "color_over_life",
+                "gradient": {
+                  "stops": [
+                    [
+                      0,
+                      [
+                        96,
+                        66,
+                        44
+                      ]
+                    ]
+                  ]
+                },
+                "vary": 0.15
               }
             ]
           },
@@ -730,7 +729,6 @@
               "lo": 10.08,
               "hi": 15.680000000000001
             },
-            "include_in_presets": false,
             "modules": [
               {
                 "module": "emission",
@@ -835,13 +833,12 @@
             "graphic": "smoke",
             "lifetime": {
               "lo": 0.5,
-              "hi": 0.9
+              "hi": 1.15
             },
             "size": {
-              "lo": 1.8,
-              "hi": 2.6
+              "lo": 1.5,
+              "hi": 2.5
             },
-            "include_in_presets": false,
             "modules": [
               {
                 "module": "emission",
@@ -915,36 +912,41 @@
                     [
                       0,
                       [
-                        235,
-                        232,
-                        226
+                        50,
+                        125,
+                        205
                       ]
                     ],
                     [
-                      1,
+                      0.4404,
                       [
-                        170,
-                        170,
-                        172
+                        225,
+                        80,
+                        180
                       ]
                     ]
                   ]
                 }
+              },
+              {
+                "module": "soft_dot",
+                "halo_shift": 0.35,
+                "core_alpha": 0.8627450980392157,
+                "halo_alpha": 0.35294117647058826
               }
             ]
           },
           {
             "name": "FX 1",
-            "graphic": "flame",
+            "graphic": "m:star",
             "lifetime": {
-              "lo": 1.25,
-              "hi": 3.85
+              "lo": 0.65,
+              "hi": 1.5
             },
             "size": {
-              "lo": 2,
+              "lo": 3,
               "hi": 10
             },
-            "include_in_presets": false,
             "modules": [
               {
                 "module": "emission",
@@ -1053,6 +1055,30 @@
                     ]
                   ]
                 }
+              },
+              {
+                "module": "rotation_over_life",
+                "curve": {
+                  "points": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      0
+                    ]
+                  ]
+                },
+                "degrees": 360,
+                "angle_deg": {
+                  "lo": -40,
+                  "hi": 35
+                },
+                "spin_deg": {
+                  "lo": -100,
+                  "hi": 100
+                }
               }
             ]
           }
@@ -1061,8 +1087,8 @@
       {
         "name": "Particle 1",
         "primary": true,
-        "graphic": "00688",
-        "art_scale": 1,
+        "graphic": "h:d2453c9b68553ba4",
+        "art_scale": 1.4,
         "count": 1,
         "spread": 0,
         "gravity": 0.08,
@@ -1072,7 +1098,6 @@
         "fly_speed": 5,
         "steer": 3,
         "walk_speed": 1,
-        "jump_power": 1,
         "start_direction": "Away",
         "range_px": 1200,
         "emits": "",
@@ -1121,5 +1146,5 @@
     }
   },
   "deps": [],
-  "rev": 1
+  "rev": 2
 }
