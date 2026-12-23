@@ -1,0 +1,49 @@
+{
+  "type": "graphic",
+  "id": "Phil/h:c2321659cc618de4",
+  "name": "h:c2321659cc618de4",
+  "author": "Phil",
+  "schema": 1,
+  "engine_min": "0.2.0",
+  "hash": "b037a8d7f8f0652f",
+  "spec": {
+    "version": 2,
+    "id": "h:c2321659cc618de4",
+    "kind": "weapon",
+    "name": "Marshmellow Gun",
+    "tags": [],
+    "size": 22.175473579262214,
+    "forward_deg": 0,
+    "when_left": "mirror",
+    "pivot": [
+      0.41796541066614107,
+      0.6234363860263141
+    ],
+    "anchors": [
+      {
+        "name": "muzzle",
+        "pos": [
+          0.8546064312487676,
+          0.3434441635880484
+        ]
+      },
+      {
+        "name": "eject",
+        "pos": [
+          0.19701453278095626,
+          0.2034480523689157
+        ]
+      },
+      {
+        "name": "sight",
+        "pos": [
+          0.659959229302295,
+          0.08937714693110381
+        ]
+      }
+    ],
+    "file": "a64ddeafaaa596b4c5fb14cb23d46ec770b462682ede069c69605a5ec71f6339.webp"
+  },
+  "deps": [],
+  "rev": 1
+}
