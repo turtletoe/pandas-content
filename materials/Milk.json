@@ -1,11 +1,11 @@
 {
   "type": "material",
-  "id": "you/Milk",
+  "id": "turtletoe/Milk",
   "name": "Milk",
-  "author": "you",
+  "author": "turtletoe",
   "schema": 1,
   "engine_min": "0.2.0",
-  "hash": "ddfe25e44322956b",
+  "hash": "c6432e8aadee342f",
   "spec": {
     "version": 1,
     "family": "liquid",
@@ -50,6 +50,86 @@
             "material": "",
             "size": 0,
             "needs": 0
+          },
+          {
+            "kind": "emit_fx",
+            "rate": 0,
+            "material": "",
+            "size": 0,
+            "needs": 0,
+            "fx": {
+              "name": "Tracer",
+              "graphic": "ember",
+              "lifetime": {
+                "lo": 0.25,
+                "hi": null
+              },
+              "size": {
+                "lo": 2,
+                "hi": null
+              },
+              "modules": [
+                {
+                  "module": "emission",
+                  "shape": "line",
+                  "sampling": "volume",
+                  "mode": "burst",
+                  "count": {
+                    "lo": 1,
+                    "hi": null
+                  },
+                  "duration": 0,
+                  "rate": 20,
+                  "radius": 0,
+                  "length": 0,
+                  "spread_deg": 360,
+                  "base_deg": -90,
+                  "attached": false
+                },
+                {
+                  "module": "alpha_over_life",
+                  "curve": {
+                    "points": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        0
+                      ]
+                    ]
+                  }
+                },
+                {
+                  "module": "color_over_life",
+                  "gradient": {
+                    "stops": [
+                      [
+                        0,
+                        [
+                          255,
+                          240,
+                          190
+                        ]
+                      ],
+                      [
+                        1,
+                        [
+                          255,
+                          150,
+                          60
+                        ]
+                      ]
+                    ]
+                  }
+                },
+                {
+                  "module": "blend",
+                  "mode": "additive"
+                }
+              ]
+            }
           }
         ]
       }
@@ -91,5 +171,5 @@
     "render_smooth": 0.7
   },
   "deps": [],
-  "rev": 1
+  "rev": 2
 }
