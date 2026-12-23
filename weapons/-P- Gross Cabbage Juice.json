@@ -1,0 +1,92 @@
+{
+  "type": "weapon",
+  "id": "you/-P- Gross Cabbage Juice",
+  "name": "-P- Gross Cabbage Juice",
+  "author": "you",
+  "schema": 1,
+  "engine_min": "0.2.0",
+  "hash": "c6cc80d6b5d9f30f",
+  "spec": {
+    "version": 3,
+    "name": "-P- Gross Cabbage Juice",
+    "spawn_point": "sky",
+    "held": "00651",
+    "cost": 0,
+    "particles": [
+      {
+        "name": "Particle 1",
+        "primary": true,
+        "graphic": "00624",
+        "art_scale": 1,
+        "gravity": 0.08,
+        "bounce": 0,
+        "wind": 0,
+        "fly_speed": 5,
+        "steer": 3,
+        "walk_speed": 1,
+        "start_direction": "Away",
+        "range_px": 1200,
+        "emits": "",
+        "emit_rate": 3,
+        "emit_speed": 2.4,
+        "emit_spread": 9,
+        "emit_seconds": 0.5,
+        "persist": false,
+        "turn_rate": 4,
+        "seek_after": 0.5,
+        "seek_for": 0,
+        "lock_on": 0.8,
+        "dig_speed": 2,
+        "tunnel_width": 16,
+        "dig_for": 2,
+        "max_fall": 0,
+        "drops": 5,
+        "waves": 1,
+        "wave_time": 1.2,
+        "wave_gap": 0.6,
+        "drop_angle": 20,
+        "drop_random": false,
+        "drop_speed": 0,
+        "strip_width": 200,
+        "delivery": "plane",
+        "vehicle_graphic": "",
+        "type": "airdrop",
+        "terrain": "collide",
+        "homing": "off",
+        "triggers": [
+          {
+            "kind": "timer",
+            "then": "die",
+            "nth": 1,
+            "duration": 3,
+            "mode": "on_completion",
+            "radius": 0,
+            "interval": 0,
+            "affects": "everyone",
+            "effects": [
+              {
+                "fx": "emit_substance",
+                "material": "Hydro Jet",
+                "amount": 30,
+                "speed": 3,
+                "spread": 30,
+                "inherit": 0.6
+              },
+              {
+                "fx": "emit_substance",
+                "material": "Poison Gas",
+                "amount": 15,
+                "speed": 3,
+                "spread": 10,
+                "inherit": 0.6
+              }
+            ]
+          }
+        ],
+        "fx": []
+      }
+    ]
+  },
+  "deps": [],
+  "rev": 1
+}
