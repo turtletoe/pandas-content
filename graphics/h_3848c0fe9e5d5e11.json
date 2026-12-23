@@ -1,0 +1,49 @@
+{
+  "type": "graphic",
+  "id": "Phil/h:3848c0fe9e5d5e11",
+  "name": "h:3848c0fe9e5d5e11",
+  "author": "Phil",
+  "schema": 1,
+  "engine_min": "0.2.0",
+  "hash": "5bdc3ee68d76fbde",
+  "spec": {
+    "version": 2,
+    "id": "h:3848c0fe9e5d5e11",
+    "kind": "weapon",
+    "name": "Carrot Machine Gun",
+    "tags": [],
+    "size": 41,
+    "forward_deg": 0,
+    "when_left": "mirror",
+    "pivot": [
+      0.3333333333333333,
+      0.7
+    ],
+    "anchors": [
+      {
+        "name": "muzzle",
+        "pos": [
+          0.9505080528098434,
+          0.358999287056841
+        ]
+      },
+      {
+        "name": "eject",
+        "pos": [
+          0.29061542360775106,
+          0.6338064683388425
+        ]
+      },
+      {
+        "name": "sight",
+        "pos": [
+          0.8399115227759729,
+          0.2656685462440858
+        ]
+      }
+    ],
+    "file": "691704409a327ac1b3b5df20d68353e68381ab15df9417fda89fe35a4cef0842.webp"
+  },
+  "deps": [],
+  "rev": 1
+}
