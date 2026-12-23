@@ -1,0 +1,27 @@
+{
+  "type": "graphic",
+  "id": "turtletoe/h:39ce02a4f015f976",
+  "name": "h:39ce02a4f015f976",
+  "author": "turtletoe",
+  "schema": 1,
+  "engine_min": "0.2.0",
+  "hash": "ba2709d035374fcc",
+  "spec": {
+    "version": 2,
+    "id": "h:39ce02a4f015f976",
+    "kind": "projectile",
+    "name": "Molotov Projectile",
+    "tags": [],
+    "size": 14,
+    "forward_deg": 0,
+    "when_left": "mirror",
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "anchors": [],
+    "file": "4a35c91eef2d759c89fd85aa57949cbf45935e5f07465a252470aed2f1adfaa1.webp"
+  },
+  "deps": [],
+  "rev": 1
+}
