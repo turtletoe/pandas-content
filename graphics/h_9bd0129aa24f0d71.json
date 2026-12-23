@@ -1,0 +1,27 @@
+{
+  "type": "graphic",
+  "id": "Phil/h:9bd0129aa24f0d71",
+  "name": "h:9bd0129aa24f0d71",
+  "author": "Phil",
+  "schema": 1,
+  "engine_min": "0.2.0",
+  "hash": "d92adc5a32b12c09",
+  "spec": {
+    "version": 2,
+    "id": "h:9bd0129aa24f0d71",
+    "kind": "projectile",
+    "name": "strawberry ice cream",
+    "tags": [],
+    "size": 20,
+    "forward_deg": 90,
+    "when_left": "mirror",
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "anchors": [],
+    "file": "23df8d3b93ad48a2ec9152d24263b02666e06c299f499bc89ac6b6951eaa6e61.webp"
+  },
+  "deps": [],
+  "rev": 1
+}
