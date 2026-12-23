@@ -1,0 +1,27 @@
+{
+  "type": "graphic",
+  "id": "Phil/h:45a1ee0c63e4ba99",
+  "name": "h:45a1ee0c63e4ba99",
+  "author": "Phil",
+  "schema": 1,
+  "engine_min": "0.2.0",
+  "hash": "cf613a5e6efccc7d",
+  "spec": {
+    "version": 2,
+    "id": "h:45a1ee0c63e4ba99",
+    "kind": "projectile",
+    "name": "Vanilla Ice Cream",
+    "tags": [],
+    "size": 20,
+    "forward_deg": 90,
+    "when_left": "mirror",
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "anchors": [],
+    "file": "374bcdac333094a37e0a5d167575d842358dee39e77462c08a13f2c6d318238e.webp"
+  },
+  "deps": [],
+  "rev": 1
+}
