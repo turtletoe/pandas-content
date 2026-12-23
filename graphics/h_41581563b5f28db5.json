@@ -1,0 +1,49 @@
+{
+  "type": "graphic",
+  "id": "Phil/h:41581563b5f28db5",
+  "name": "h:41581563b5f28db5",
+  "author": "Phil",
+  "schema": 1,
+  "engine_min": "0.2.0",
+  "hash": "52d61a8ab49befbf",
+  "spec": {
+    "version": 2,
+    "id": "h:41581563b5f28db5",
+    "kind": "projectile",
+    "name": "Fireworks Rocket",
+    "tags": [],
+    "size": 40,
+    "forward_deg": 0,
+    "when_left": "mirror",
+    "pivot": [
+      0.6870759648537428,
+      0.4989953982759739
+    ],
+    "anchors": [
+      {
+        "name": "tail",
+        "pos": [
+          0.25775775775775783,
+          0.4938103571197097
+        ]
+      },
+      {
+        "name": "nose",
+        "pos": [
+          0.9673562451340229,
+          0.5041804394322381
+        ]
+      },
+      {
+        "name": "fuse",
+        "pos": [
+          0.059782004226448575,
+          0.4938103571197097
+        ]
+      }
+    ],
+    "file": "515173689113f02d9ce816e59be5e37a94e8c3e57711dd1480a9809ca2f27dc4.webp"
+  },
+  "deps": [],
+  "rev": 1
+}
